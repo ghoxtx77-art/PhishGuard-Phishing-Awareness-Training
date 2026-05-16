@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 02 — Fake Websites | PhishGuard</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="module-page">
+  <div class="scanline"></div>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" style="text-decoration:none">⬡ PHISHGUARD</a>
+    <div class="nav-xp">XP: <span id="xp-display">0</span></div>
+  </nav>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-track"><div class="progress-bar-fill"></div></div>
+  </div>
+
+  <div class="module-header" data-num="02">
+    <div class="module-tag">// MODULE 02 OF 04</div>
+    <h1>FAKE WEBSITES</h1>
+    <p>Attackers build pixel-perfect clones of real websites to steal your login credentials. Learn to detect them before you type a single character.</p>
+    <div class="module-xp-badge">+100 XP ON COMPLETION</div>
+  </div>
+
+  <div class="module-content">
+
+    <!-- LESSON 1 -->
+    <div class="lesson-block">
+      <h2>What Are Spoofed / Fake Websites?</h2>
+      <p>Spoofed websites are near-identical copies of legitimate sites — your bank, Google, Microsoft, or company portal — designed to capture your credentials the moment you type them in.</p>
+      <p>Modern phishing kits can clone a real website in minutes. The page can look indistinguishable from the real thing. Your only protection is knowing what to look for in the browser, not on the page itself.</p>
+      <div class="alert-box alert-warn">⚠ A page that LOOKS real can still be completely fake. Design is not proof of legitimacy. Focus on the URL and SSL indicators.</div>
+    </div>
+
+    <!-- FAKE SITE EXAMPLE 1: NO PADLOCK -->
+    <div class="lesson-block">
+      <h2>Example 1 — No HTTPS / Missing Padlock</h2>
+      <p>Look at the browser address bar below. Notice the warning indicator and the suspicious URL.</p>
+
+      <div class="sim-browser">
+        <div class="sim-browser-bar">
+          <div class="browser-dots">
+            <span class="b-r"></span><span class="b-y"></span><span class="b-g"></span>
+          </div>
+          <div class="url-bar">
+            <span class="no-lock">⚠</span>
+            <span class="url-text"><span class="url-fake">http://</span>google-account-signin.com/login</span>
+          </div>
+        </div>
+        <div class="sim-browser-body">
+          <div class="fake-site-content">
+            <div class="fake-site-logo">Google</div>
+            <h3>Sign in to your Google Account</h3>
+            <input class="fake-input" type="email" value="Enter your email" readonly/>
+            <input class="fake-input" type="password" value="••••••••" readonly/>
+            <button class="fake-btn" disabled>Sign In</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flag-label">
+        <h4>🚩 What's Wrong Here</h4>
+        <div class="flag-item"><span class="flag-num">1</span><span><strong>HTTP, not HTTPS:</strong> No padlock. Real Google always uses HTTPS. HTTP means your data is transmitted unencrypted — and the site identity isn't verified.</span></div>
+        <div class="flag-item"><span class="flag-num">2</span><span><strong>Wrong domain:</strong> "google-account-signin.com" is NOT google.com. The real Google sign-in is only at accounts.google.com.</span></div>
+        <div class="flag-item"><span class="flag-num">3</span><span><strong>Lookalike name:</strong> The domain uses "google" as a keyword to appear legitimate — this is called a homograph attack or domain squatting.</span></div>
+      </div>
+    </div>
+
+    <!-- FAKE SITE EXAMPLE 2: SSL BUT WRONG DOMAIN -->
+    <div class="lesson-block">
+      <h2>Example 2 — HTTPS Doesn't Mean Safe</h2>
+      <p>Many people believe that the padlock (🔒) means a website is safe. That's a dangerous myth.</p>
+
+      <div class="sim-browser">
+        <div class="sim-browser-bar">
+          <div class="browser-dots">
+            <span class="b-r"></span><span class="b-y"></span><span class="b-g"></span>
+          </div>
+          <div class="url-bar">
+            <span style="color:#28c840">🔒</span>
+            <span class="url-text">https://<span class="url-fake">faceb00k-login.net</span>/signin</span>
+          </div>
+        </div>
+        <div class="sim-browser-body">
+          <div class="fake-site-content">
+            <div class="fake-site-logo" style="color:#1877f2">facebook</div>
+            <h3>Log in to Facebook</h3>
+            <input class="fake-input" type="email" value="Email or phone number" readonly/>
+            <input class="fake-input" type="password" value="••••••••" readonly/>
+            <button class="fake-btn" style="background:#1877f2" disabled>Log In</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flag-label">
+        <h4>🚩 The SSL Trap</h4>
+        <div class="flag-item"><span class="flag-num">1</span><span><strong>HTTPS only means the connection is encrypted</strong> — not that the site itself is legitimate. Attackers can and do get free SSL certificates for fake domains.</span></div>
+        <div class="flag-item"><span class="flag-num">2</span><span><strong>The domain is still wrong:</strong> "faceb00k-login.net" — two zeros replacing the letter O. Never ignore the actual domain name.</span></div>
+        <div class="flag-item"><span class="flag-num">3</span><span><strong>Wrong TLD:</strong> Facebook uses .com — not .net. The real site is always facebook.com.</span></div>
+      </div>
+
+      <div class="alert-box alert-danger">🔒 A padlock = encrypted tunnel. It does NOT = trustworthy website. Always read the full domain name.</div>
+    </div>
+
+    <!-- URL TRICKS LESSON -->
+    <div class="lesson-block">
+      <h2>URL Tricks Attackers Use</h2>
+      <ul>
+        <li><strong style="color:var(--accent)">Typosquatting:</strong> paypal.com → paypai.com (lowercase L looks like i)</li>
+        <li><strong style="color:var(--accent)">Subdomain tricks:</strong> paypal.com.evil-site.net — the real domain is evil-site.net, not paypal.com</li>
+        <li><strong style="color:var(--accent)">Homograph attacks:</strong> Using Unicode characters that look identical — аpple.com (Cyrillic 'а') vs apple.com</li>
+        <li><strong style="color:var(--accent)">Hyphen tricks:</strong> amazon-account-secure.com looks trustworthy but is completely fake</li>
+        <li><strong style="color:var(--accent)">URL shorteners:</strong> bit.ly/3xJk... hides where the link actually goes</li>
+        <li><strong style="color:var(--accent)">Extra TLDs:</strong> microsoft.com.login-verify.ru — .ru is the real TLD here, not .com</li>
+      </ul>
+      <div class="alert-box alert-info">💡 Rule of thumb: The REAL domain is always the word immediately before the LAST dot before the first slash. In "paypal.com.verify.net/login" — the real domain is <strong>verify.net</strong>.</div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-section">
+      <h3>// KNOWLEDGE CHECK</h3>
+      <div id="quiz-module2"></div>
+      <div class="quiz-score" id="quiz-module2-score"></div>
+    </div>
+
+    <button class="btn-complete" onclick="completeModule2()">✓ COMPLETE MODULE &amp; EARN 100 XP</button>
+
+    <div class="nav-buttons">
+      <a href="module1.html" class="btn-nav">← MODULE 01</a>
+      <a href="module3.html" class="btn-nav primary">MODULE 03 →</a>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+  <script>
+    initQuiz('quiz-module2', [
+      {
+        question: "You receive a link to https://paypal.com.account-update.net/login. What is the REAL domain of this URL?",
+        options: ["paypal.com", "account-update.net", "paypal.com.account-update.net", "login"],
+        correct: 1,
+        explanation: "The real domain is always the part immediately before the last dot before the first slash. Here that's 'account-update.net' — not PayPal."
+      },
+      {
+        question: "A website has a green padlock (🔒) and says HTTPS. Does this mean it's safe to enter your password?",
+        options: ["Yes — HTTPS means it's verified and secure", "Yes — padlocks are only given to legitimate businesses", "No — HTTPS only means the connection is encrypted, not that the site is legitimate", "Only if the site looks professional"],
+        correct: 2,
+        explanation: "HTTPS only encrypts the data in transit. Attackers can get free SSL certificates for fake domains. You must still verify the full domain name."
+      },
+      {
+        question: "Which of these URLs is the REAL Microsoft login page?",
+        options: ["microsoft-login.com/signin", "login.microsoft.com", "microsoftonline.account-verify.net", "secure-microsoft.org/login"],
+        correct: 1,
+        explanation: "login.microsoft.com is a legitimate Microsoft subdomain. All others use fake domains trying to impersonate Microsoft."
+      },
+      {
+        question: "Someone sends you a bit.ly link in an email claiming it's your company's new HR portal. What should you do?",
+        options: ["Click it — bit.ly is safe", "Hover over it to preview the full URL, then verify with IT before clicking", "Click only if the email looks official", "Forward to colleagues to check"],
+        correct: 1,
+        explanation: "URL shorteners mask the real destination. Always expand or preview shortened URLs using a tool like checkshorturl.com, then verify with your IT/security team."
+      }
+    ]);
+
+    function completeModule2() {
+      PHISHGUARD.completeModule(2);
+      const btn = document.querySelector('.btn-complete');
+      btn.textContent = '✓ MODULE COMPLETE!';
+      btn.style.background = 'rgba(57,255,20,0.1)';
+      btn.disabled = true;
+      setTimeout(() => { window.location.href = 'module3.html'; }, 1200);
+    }
+  </script>
+</body>
+</html>

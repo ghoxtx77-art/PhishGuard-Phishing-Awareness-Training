@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 01 — Phishing Emails | PhishGuard</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="module-page">
+  <div class="scanline"></div>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" style="text-decoration:none">⬡ PHISHGUARD</a>
+    <div class="nav-xp">XP: <span id="xp-display">0</span></div>
+  </nav>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-track"><div class="progress-bar-fill" style="width:0%"></div></div>
+  </div>
+
+  <div class="module-header" data-num="01">
+    <div class="module-tag">// MODULE 01 OF 04</div>
+    <h1>PHISHING EMAILS</h1>
+    <p>Master the art of spotting malicious emails. Learn to read between the lines before attackers exploit your trust.</p>
+    <div class="module-xp-badge">+100 XP ON COMPLETION</div>
+  </div>
+
+  <div class="module-content">
+
+    <!-- LESSON 1 -->
+    <div class="lesson-block">
+      <h2>What Is a Phishing Email?</h2>
+      <p>Phishing emails are fraudulent messages designed to trick you into revealing sensitive information — passwords, credit card numbers, or account details — or to install malware on your device.</p>
+      <p>Attackers craft these emails to look legitimate, often impersonating trusted organizations like your bank, a government agency, or even your own company's IT department.</p>
+      <div class="alert-box alert-warn">⚠ 91% of all cyberattacks begin with a phishing email. It's the #1 vector for corporate breaches worldwide.</div>
+    </div>
+
+    <!-- SIMULATED PHISHING EMAIL -->
+    <div class="lesson-block">
+      <h2>Real Example: Anatomy of a Phishing Email</h2>
+      <p>Study this simulated phishing email carefully. The highlighted areas are red flags — hover over them to understand why.</p>
+
+      <div class="sim-email">
+        <div class="sim-email-header">
+          <h3>⚠ Urgent: Your PayPal Account Has Been Limited</h3>
+          <div class="sim-email-meta">
+            <div class="field"><strong>From:</strong> <span class="red-flag" title="Red Flag: Sender domain is not paypal.com">service@paypa1-secure.com</span></div>
+            <div class="field"><strong>To:</strong> you@yourcompany.com</div>
+            <div class="field"><strong>Date:</strong> Mon, 14 May 2026, 02:34 AM</div>
+            <div class="field"><strong>Subject:</strong> <span class="red-flag" title="Red Flag: Creates urgency/fear">Urgent: Your PayPal Account Has Been Limited</span></div>
+          </div>
+        </div>
+        <div class="sim-email-body">
+          <div class="email-logo">PayPal</div>
+          <p>Dear <span class="red-flag" title="Red Flag: Generic greeting, not your actual name">Valued Customer</span>,</p>
+          <br>
+          <p>We have detected <span class="red-flag" title="Red Flag: Vague threat to create panic">unusual activity</span> on your PayPal account. To avoid permanent suspension, you must verify your identity within <span class="red-flag" title="Red Flag: Artificial urgency — 24-hour deadline">24 hours</span>.</p>
+          <br>
+          <p>Click below to restore access:</p>
+          <a href="#" class="email-btn" onclick="return false;" title="DO NOT click real links like this">Verify My Account Now</a>
+          <br><br>
+          <p>If you do not verify, your account will be <span class="red-flag" title="Red Flag: Fear-based language to override critical thinking">permanently suspended</span>.</p>
+          <br>
+          <p>Regards,<br><span class="red-flag" title="Red Flag: Vague signature — no real contact info">PayPal Security Team</span></p>
+          <br>
+          <p style="font-size:0.7rem;color:#999">© PayPal Inc. | <span class="red-flag" title="Red Flag: Footer link goes to wrong domain">www.paypal-account-verify.net</span></p>
+        </div>
+      </div>
+
+      <div class="flag-label">
+        <h4>🚩 Red Flags Identified</h4>
+        <div class="flag-item"><span class="flag-num">1</span><span><strong>Fake sender domain:</strong> "paypa1-secure.com" — the "l" in PayPal is replaced with the number "1". Legitimate PayPal emails only come from @paypal.com.</span></div>
+        <div class="flag-item"><span class="flag-num">2</span><span><strong>Generic greeting:</strong> Real companies address you by your registered name, not "Valued Customer".</span></div>
+        <div class="flag-item"><span class="flag-num">3</span><span><strong>Artificial urgency:</strong> "24 hours" and "permanent suspension" are pressure tactics to make you act without thinking.</span></div>
+        <div class="flag-item"><span class="flag-num">4</span><span><strong>Suspicious link:</strong> The button likely leads to a fake site. Always hover over links to preview the destination before clicking.</span></div>
+        <div class="flag-item"><span class="flag-num">5</span><span><strong>Mismatched footer URL:</strong> The footer link leads to "paypal-account-verify.net" — not the official paypal.com domain.</span></div>
+        <div class="flag-item"><span class="flag-num">6</span><span><strong>Sent at 2:34 AM:</strong> Attackers often send phishing emails in off-hours hoping you're less alert.</span></div>
+      </div>
+    </div>
+
+    <!-- LESSON 2 -->
+    <div class="lesson-block">
+      <h2>Common Phishing Email Types</h2>
+      <ul>
+        <li><strong style="color:var(--accent)">Spear Phishing</strong> — Targeted attacks using your name, role, or company details to appear more convincing.</li>
+        <li><strong style="color:var(--accent)">Whaling</strong> — Phishing aimed specifically at executives (CEO, CFO). High-value targets.</li>
+        <li><strong style="color:var(--accent)">Business Email Compromise (BEC)</strong> — Attacker impersonates your boss and asks you to transfer funds or share credentials.</li>
+        <li><strong style="color:var(--accent)">Clone Phishing</strong> — A legitimate email is copied and resent with malicious links replacing the originals.</li>
+        <li><strong style="color:var(--accent)">Smishing</strong> — Phishing via SMS text messages instead of email.</li>
+      </ul>
+      <div class="alert-box alert-danger">🎯 Spear phishing is 3x more successful than generic phishing because it feels personal. Always verify requests — even if an email seems to know your name.</div>
+    </div>
+
+    <!-- LESSON 3 -->
+    <div class="lesson-block">
+      <h2>How to Verify a Suspicious Email</h2>
+      <ul>
+        <li>Check the sender's full email address — not just the display name.</li>
+        <li>Hover over all links before clicking to see the real destination URL.</li>
+        <li>Call the sender directly using a phone number from official sources — never from the email.</li>
+        <li>Look for spelling/grammar errors (they're often deliberate to bypass spam filters).</li>
+        <li>Check if the email matches previous communications from that organization.</li>
+        <li>When in doubt — report it to your IT/security team. Never guess.</li>
+      </ul>
+      <div class="alert-box alert-info">💡 Pro tip: Enable "Show full headers" in your email client to see the real routing path of any suspicious email.</div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-section">
+      <h3>// KNOWLEDGE CHECK</h3>
+      <div id="quiz-module1"></div>
+      <div class="quiz-score" id="quiz-module1-score"></div>
+    </div>
+
+    <!-- COMPLETE MODULE -->
+    <button class="btn-complete" onclick="completeModule1()">✓ COMPLETE MODULE &amp; EARN 100 XP</button>
+
+    <div class="nav-buttons">
+      <a href="index.html" class="btn-nav">← BACK TO HQ</a>
+      <a href="module2.html" class="btn-nav primary">MODULE 02 →</a>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+  <script>
+    initQuiz('quiz-module1', [
+      {
+        question: "You receive an email from 'security@paypa1.com' asking you to verify your account immediately or face suspension. What is the FIRST thing you should check?",
+        options: ["Click the link to see where it goes", "Check the sender's full email address domain", "Reply asking if the email is real", "Ignore it and do nothing"],
+        correct: 1,
+        explanation: "Always check the full sender domain first. 'paypa1.com' uses the number 1 instead of the letter l — a classic lookalike domain attack."
+      },
+      {
+        question: "An email from your 'CEO' asks you urgently to transfer $5,000 to a vendor account — reply needed in 30 minutes. This is most likely a:",
+        options: ["Legitimate urgent business request", "Business Email Compromise (BEC) attack", "IT security test", "Newsletter"],
+        correct: 1,
+        explanation: "This is a classic BEC attack. Attackers impersonate executives to create urgency. Always verify financial requests via a phone call to the executive directly."
+      },
+      {
+        question: "Which of these email senders is MOST suspicious?",
+        options: ["security@amazon.com", "noreply@amazon-security-alert.net", "no-reply@notifications.amazon.com", "info@amazon.com"],
+        correct: 1,
+        explanation: "'amazon-security-alert.net' is not an Amazon domain. Legitimate Amazon emails come from amazon.com subdomains only."
+      },
+      {
+        question: "A phishing email designed specifically for you — using your name, company, and job title — is called:",
+        options: ["Bulk phishing", "Whaling", "Spear phishing", "Clone phishing"],
+        correct: 2,
+        explanation: "Spear phishing is highly targeted and uses personal details to appear legitimate. It has a significantly higher success rate than generic phishing."
+      }
+    ]);
+
+    function completeModule1() {
+      PHISHGUARD.completeModule(1);
+      const btn = document.querySelector('.btn-complete');
+      btn.textContent = '✓ MODULE COMPLETE!';
+      btn.style.background = 'rgba(57,255,20,0.1)';
+      btn.disabled = true;
+      setTimeout(() => { window.location.href = 'module2.html'; }, 1200);
+    }
+  </script>
+</body>
+</html>

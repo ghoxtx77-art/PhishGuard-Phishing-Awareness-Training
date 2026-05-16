@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 04 — Best Practices | PhishGuard</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="module-page">
+  <div class="scanline"></div>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" style="text-decoration:none">⬡ PHISHGUARD</a>
+    <div class="nav-xp">XP: <span id="xp-display">0</span></div>
+  </nav>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-track"><div class="progress-bar-fill"></div></div>
+  </div>
+
+  <div class="module-header" data-num="04">
+    <div class="module-tag">// MODULE 04 OF 04</div>
+    <h1>BEST PRACTICES</h1>
+    <p>Knowledge without action is vulnerability. Build the habits and defenses that make phishing attacks fail — every time.</p>
+    <div class="module-xp-badge">+100 XP ON COMPLETION</div>
+  </div>
+
+  <div class="module-content">
+
+    <!-- DEFENSE STACK -->
+    <div class="lesson-block">
+      <h2>Your Personal Security Stack</h2>
+      <p>Think of your security like layers of armor. A single layer can be pierced. Multiple layers mean attackers must break through all of them.</p>
+
+      <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:1rem;">
+        <div style="background:rgba(0,212,255,0.05);border:1px solid var(--accent);padding:1.2rem;display:flex;gap:1rem;align-items:flex-start">
+          <span style="font-size:1.5rem;flex-shrink:0">🔐</span>
+          <div>
+            <strong style="color:var(--accent);font-family:var(--font-head);font-size:0.85rem;letter-spacing:1px">LAYER 1 — MULTI-FACTOR AUTHENTICATION (MFA)</strong>
+            <p style="margin-top:0.5rem">Enable MFA on every account. Even if an attacker steals your password via phishing, they can't log in without the second factor. Use an authenticator app (Google Authenticator, Microsoft Authenticator) — SMS is better than nothing but can be intercepted via SIM-swapping.</p>
+          </div>
+        </div>
+        <div style="background:rgba(0,212,255,0.05);border:1px solid var(--border);padding:1.2rem;display:flex;gap:1rem;align-items:flex-start">
+          <span style="font-size:1.5rem;flex-shrink:0">🔑</span>
+          <div>
+            <strong style="color:var(--accent);font-family:var(--font-head);font-size:0.85rem;letter-spacing:1px">LAYER 2 — PASSWORD MANAGER</strong>
+            <p style="margin-top:0.5rem">Use a password manager (Bitwarden, 1Password) to generate and store unique, complex passwords for every site. Password managers also autofill only on legitimate domains — they won't fill in your credentials on a fake site, giving you a passive layer of phishing protection.</p>
+          </div>
+        </div>
+        <div style="background:rgba(0,212,255,0.05);border:1px solid var(--border);padding:1.2rem;display:flex;gap:1rem;align-items:flex-start">
+          <span style="font-size:1.5rem;flex-shrink:0">🌐</span>
+          <div>
+            <strong style="color:var(--accent);font-family:var(--font-head);font-size:0.85rem;letter-spacing:1px">LAYER 3 — BROWSER SECURITY</strong>
+            <p style="margin-top:0.5rem">Keep browsers updated. Use extensions like uBlock Origin to block malicious ads. Bookmark important sites (bank, payroll, email) and always navigate from bookmarks — never from email links.</p>
+          </div>
+        </div>
+        <div style="background:rgba(0,212,255,0.05);border:1px solid var(--border);padding:1.2rem;display:flex;gap:1rem;align-items:flex-start">
+          <span style="font-size:1.5rem;flex-shrink:0">📧</span>
+          <div>
+            <strong style="color:var(--accent);font-family:var(--font-head);font-size:0.85rem;letter-spacing:1px">LAYER 4 — EMAIL HABITS</strong>
+            <p style="margin-top:0.5rem">Never click links in unexpected emails. Navigate directly to the site instead. Report suspicious emails using your company's phishing report button. Never open attachments from unknown senders — especially .exe, .zip, .docm files.</p>
+          </div>
+        </div>
+        <div style="background:rgba(0,212,255,0.05);border:1px solid var(--border);padding:1.2rem;display:flex;gap:1rem;align-items:flex-start">
+          <span style="font-size:1.5rem;flex-shrink:0">📞</span>
+          <div>
+            <strong style="color:var(--accent);font-family:var(--font-head);font-size:0.85rem;letter-spacing:1px">LAYER 5 — VERIFY BEFORE YOU ACT</strong>
+            <p style="margin-top:0.5rem">Any request for money, credentials, or sensitive data — regardless of who it seems to be from — must be verified out-of-band (a separate communication channel). Call the person directly. Never use contact info from the suspicious message itself.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT TO DO IF YOU CLICK -->
+    <div class="lesson-block">
+      <h2>⚡ If You Think You've Been Phished</h2>
+      <p>Don't panic. Speed matters — act fast and follow these steps:</p>
+      <div style="counter-reset:steps">
+        <div class="flag-item" style="margin-bottom:1rem"><span class="flag-num" style="background:var(--accent2)">1</span><span><strong>Don't enter any more information.</strong> Close the tab immediately if you're on a fake site.</span></div>
+        <div class="flag-item" style="margin-bottom:1rem"><span class="flag-num" style="background:var(--accent2)">2</span><span><strong>Change your password immediately</strong> on the real site — use a different device if possible.</span></div>
+        <div class="flag-item" style="margin-bottom:1rem"><span class="flag-num" style="background:var(--accent2)">3</span><span><strong>Enable or re-verify MFA</strong> on the account in question.</span></div>
+        <div class="flag-item" style="margin-bottom:1rem"><span class="flag-num" style="background:var(--accent2)">4</span><span><strong>Report it to your IT/security team immediately.</strong> Include the email or link. Don't delete it — they need it for investigation.</span></div>
+        <div class="flag-item" style="margin-bottom:1rem"><span class="flag-num" style="background:var(--accent2)">5</span><span><strong>Check for unauthorized activity</strong> — bank transactions, sent emails, account logins.</span></div>
+        <div class="flag-item"><span class="flag-num" style="background:var(--accent2)">6</span><span><strong>If malware may have been installed,</strong> disconnect from the network and contact IT. Don't try to fix it yourself.</span></div>
+      </div>
+      <div class="alert-box alert-info">💡 Reporting a phishing attempt — even if you clicked — is NEVER shameful. It helps protect your whole organization. The people who don't report are the actual risk.</div>
+    </div>
+
+    <!-- QUICK CHECKLIST -->
+    <div class="lesson-block">
+      <h2>Quick Reference Checklist</h2>
+      <p>Before clicking any link or providing any information, run through this checklist:</p>
+      <div id="checklist" style="margin-top:1rem;display:flex;flex-direction:column;gap:0.5rem"></div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-section">
+      <h3>// KNOWLEDGE CHECK</h3>
+      <div id="quiz-module4"></div>
+      <div class="quiz-score" id="quiz-module4-score"></div>
+    </div>
+
+    <button class="btn-complete" onclick="completeModule4()">✓ COMPLETE ALL MODULES &amp; EARN 100 XP</button>
+
+    <div class="nav-buttons">
+      <a href="module3.html" class="btn-nav">← MODULE 03</a>
+      <a href="results.html" class="btn-nav primary">VIEW RESULTS →</a>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+  <script>
+    // Interactive checklist
+    const checks = [
+      "Was this email/message expected?",
+      "Does the sender's full email domain match the real organization?",
+      "Does the URL start with https:// and show the correct domain?",
+      "Is there a sense of urgency or fear pushing me to act fast?",
+      "Has someone asked for my password, PIN, or MFA code?",
+      "Can I verify this request via a separate, trusted channel?",
+      "Is the link destination visible when I hover over it?",
+      "Did I navigate to this site from a saved bookmark (not a link)?"
+    ];
+
+    const cl = document.getElementById('checklist');
+    checks.forEach((c, i) => {
+      const item = document.createElement('label');
+      item.style.cssText = 'display:flex;gap:0.8rem;align-items:center;padding:0.7rem 1rem;background:var(--panel2);border:1px solid var(--border);cursor:pointer;transition:all 0.2s;font-size:0.9rem;';
+      item.innerHTML = `<input type="checkbox" style="accent-color:var(--accent3);width:16px;height:16px;flex-shrink:0"> ${c}`;
+      item.querySelector('input').addEventListener('change', function() {
+        item.style.borderColor = this.checked ? 'var(--accent3)' : 'var(--border)';
+        item.style.background = this.checked ? 'rgba(57,255,20,0.05)' : 'var(--panel2)';
+      });
+      cl.appendChild(item);
+    });
+
+    initQuiz('quiz-module4', [
+      {
+        question: "You entered your bank login on what you now realize was a phishing site. What is the MOST important first step?",
+        options: ["Wait and see if anything happens", "Change your password on the real bank site immediately", "Delete the phishing email", "Restart your computer"],
+        correct: 1,
+        explanation: "Change your password on the legitimate site immediately — using a different device if possible. Then enable MFA and notify your IT team."
+      },
+      {
+        question: "Why is a password manager a passive phishing defense?",
+        options: ["It warns you when sites are fake", "It only autofills credentials on the correct domain, so it won't fill in on fake sites", "It blocks malicious emails", "It encrypts all your internet traffic"],
+        correct: 1,
+        explanation: "Password managers autofill based on exact domain match. If you're on a fake site, the manager won't recognize the domain and won't autofill — giving you a passive warning."
+      },
+      {
+        question: "You receive an urgent email from your CEO asking to transfer funds to a new vendor. Best response?",
+        options: ["Process it immediately — CEOs don't have time to be questioned", "Reply to the email to confirm", "Call the CEO directly using their known number to verify", "Forward to finance and let them decide"],
+        correct: 2,
+        explanation: "Always verify financial requests via out-of-band communication — a direct phone call to a known number. Never confirm via the same channel the request came from."
+      },
+      {
+        question: "Which MFA method is MOST resistant to phishing attacks?",
+        options: ["SMS text code", "Email verification code", "Hardware security key (e.g. YubiKey)", "Answering a security question"],
+        correct: 2,
+        explanation: "Hardware security keys (FIDO2/WebAuthn) are phishing-resistant because they cryptographically verify the site's domain. Codes (SMS, email) can be intercepted or relayed in real-time by attackers."
+      }
+    ]);
+
+    function completeModule4() {
+      PHISHGUARD.completeModule(4);
+      const btn = document.querySelector('.btn-complete');
+      btn.textContent = '✓ ALL MODULES COMPLETE!';
+      btn.style.background = 'rgba(57,255,20,0.1)';
+      btn.disabled = true;
+      PHISHGUARD.addXP(100); // bonus
+      setTimeout(() => { window.location.href = 'results.html'; }, 1200);
+    }
+  </script>
+</body>
+</html>

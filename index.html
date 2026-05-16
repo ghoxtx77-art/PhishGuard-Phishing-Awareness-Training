@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PhishGuard — Phishing Awareness Training</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="landing-page">
+
+  <div class="scanline"></div>
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">⬡ PHISHGUARD</div>
+    <div class="nav-xp" id="nav-xp">XP: <span id="xp-display">0</span></div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="glitch-wrapper">
+        <h1 class="glitch" data-text="PHISHGUARD">PHISHGUARD</h1>
+      </div>
+      <p class="hero-sub">Cyber Awareness Training // Anti-Phishing Intelligence Module</p>
+      <p class="hero-desc">Learn to detect, identify and neutralize phishing attacks before they get you. Complete all 4 modules. Earn badges. Become the last line of defense.</p>
+
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Modules</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Challenges</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">500</span>
+          <span class="stat-label">Max XP</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Badges</span>
+        </div>
+      </div>
+
+      <a href="module1.html" class="btn-start">
+        <span class="btn-text">▶ LAUNCH TRAINING</span>
+        <span class="btn-glow"></span>
+      </a>
+    </div>
+
+    <div class="hero-visual">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">threat_scanner.exe</span>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd" id="t-cmd"></span><span class="cursor">█</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE OVERVIEW -->
+  <section class="modules-overview">
+    <h2 class="section-title">// MISSION BRIEFING</h2>
+    <div class="modules-grid">
+      <a href="module1.html" class="module-card" data-module="1">
+        <div class="module-icon">📧</div>
+        <div class="module-num">01</div>
+        <h3>Phishing Emails</h3>
+        <p>Learn the red flags hidden in malicious emails. Spot fakes before you click.</p>
+        <div class="module-xp">+100 XP</div>
+        <div class="module-status" id="mod1-status">LOCKED</div>
+      </a>
+      <a href="module2.html" class="module-card" data-module="2">
+        <div class="module-icon">🌐</div>
+        <div class="module-num">02</div>
+        <h3>Fake Websites</h3>
+        <p>Identify spoofed sites designed to steal your credentials. URL tricks exposed.</p>
+        <div class="module-xp">+100 XP</div>
+        <div class="module-status" id="mod2-status">LOCKED</div>
+      </a>
+      <a href="module3.html" class="module-card" data-module="3">
+        <div class="module-icon">🎭</div>
+        <div class="module-num">03</div>
+        <h3>Social Engineering</h3>
+        <p>Understand how attackers manipulate human psychology to bypass security.</p>
+        <div class="module-xp">+100 XP</div>
+        <div class="module-status" id="mod3-status">LOCKED</div>
+      </a>
+      <a href="module4.html" class="module-card" data-module="4">
+        <div class="module-icon">🛡️</div>
+        <div class="module-num">04</div>
+        <h3>Best Practices</h3>
+        <p>Build your personal security shield. The habits that keep attackers out.</p>
+        <div class="module-xp">+100 XP</div>
+        <div class="module-status" id="mod4-status">LOCKED</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- BADGES PREVIEW -->
+  <section class="badges-section">
+    <h2 class="section-title">// EARN BADGES</h2>
+    <div class="badges-row">
+      <div class="badge-preview locked">
+        <div class="badge-icon">🔍</div>
+        <span>Phish Spotter</span>
+      </div>
+      <div class="badge-preview locked">
+        <div class="badge-icon">🌐</div>
+        <span>URL Detective</span>
+      </div>
+      <div class="badge-preview locked">
+        <div class="badge-icon">🧠</div>
+        <span>Mind Shield</span>
+      </div>
+      <div class="badge-preview locked">
+        <div class="badge-icon">🛡️</div>
+        <span>Cyber Guardian</span>
+      </div>
+      <div class="badge-preview locked">
+        <div class="badge-icon">🏆</div>
+        <span>PhishGuard Elite</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>⬡ PHISHGUARD // Cybersecurity Awareness Training Platform // Built for non-technical employees</p>
+  </footer>
+
+  <script src="js/game.js"></script>
+  <script>
+    // Terminal animation
+    const lines = [
+      "Scanning for threats...",
+      "Detected: 3 phishing attempts",
+      "Source: fake-paypal.malicious.net",
+      "Subject: 'Urgent: Verify your account'",
+      "Red flags: 4 identified",
+      "Status: BLOCKED ✓",
+      "Training module: RECOMMENDED",
+      "Starting PhishGuard...",
+    ];
+    let lineIdx = 0, charIdx = 0;
+    const cmdEl = document.getElementById('t-cmd');
+    function typeTerminal() {
+      if (lineIdx >= lines.length) { lineIdx = 0; }
+      const line = lines[lineIdx];
+      if (charIdx < line.length) {
+        cmdEl.textContent += line[charIdx];
+        charIdx++;
+        setTimeout(typeTerminal, 45);
+      } else {
+        setTimeout(() => {
+          const tb = document.getElementById('terminal-body');
+          const newLine = document.createElement('div');
+          newLine.className = 't-line done';
+          newLine.textContent = '$ ' + line;
+          tb.insertBefore(newLine, tb.firstChild);
+          cmdEl.textContent = '';
+          charIdx = 0;
+          lineIdx++;
+          if (tb.children.length > 7) tb.removeChild(tb.lastChild);
+          typeTerminal();
+        }, 900);
+      }
+    }
+    typeTerminal();
+
+    // Update module statuses
+    const progress = JSON.parse(localStorage.getItem('phishguard_progress') || '{}');
+    const statuses = {1:'mod1-status',2:'mod2-status',3:'mod3-status',4:'mod4-status'};
+    document.getElementById('mod1-status').textContent = 'START';
+    document.getElementById('mod1-status').classList.add('unlocked');
+    for (let i = 1; i <= 4; i++) {
+      if (progress['module'+i]) {
+        document.getElementById(statuses[i]).textContent = '✓ DONE';
+        document.getElementById(statuses[i]).classList.add('done');
+        if (i < 4) {
+          document.getElementById(statuses[i+1]).textContent = 'START';
+          document.getElementById(statuses[i+1]).classList.add('unlocked');
+        }
+      }
+    }
+  </script>
+</body>
+</html>

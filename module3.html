@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 03 — Social Engineering | PhishGuard</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="module-page">
+  <div class="scanline"></div>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" style="text-decoration:none">⬡ PHISHGUARD</a>
+    <div class="nav-xp">XP: <span id="xp-display">0</span></div>
+  </nav>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-track"><div class="progress-bar-fill"></div></div>
+  </div>
+
+  <div class="module-header" data-num="03">
+    <div class="module-tag">// MODULE 03 OF 04</div>
+    <h1>SOCIAL ENGINEERING</h1>
+    <p>The most powerful hacking tool isn't software — it's human psychology. Learn how attackers exploit your emotions, trust, and instincts against you.</p>
+    <div class="module-xp-badge">+100 XP ON COMPLETION</div>
+  </div>
+
+  <div class="module-content">
+
+    <!-- LESSON 1 -->
+    <div class="lesson-block">
+      <h2>What Is Social Engineering?</h2>
+      <p>Social engineering is psychological manipulation — getting people to voluntarily hand over information or access by exploiting human traits: helpfulness, fear, authority, and urgency.</p>
+      <p>No technical expertise is needed. An attacker can bypass a $10 million firewall simply by calling a help desk employee and convincingly pretending to be IT support.</p>
+      <div class="alert-box alert-danger">🧠 "Humans are the weakest link in any security chain." — Kevin Mitnick, one of the world's most famous hackers, who used social engineering almost exclusively.</div>
+    </div>
+
+    <!-- THE 6 PRINCIPLES -->
+    <div class="lesson-block">
+      <h2>6 Psychological Triggers Attackers Exploit</h2>
+      <p>These are based on Dr. Robert Cialdini's principles of influence — and attackers use them with surgical precision:</p>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:1rem; margin-top:1.5rem;">
+        <div class="alert-box alert-danger" style="margin:0">
+          <strong>1. URGENCY / FEAR</strong><br>
+          "Act NOW or your account will be deleted in 1 hour!" — panic shuts down rational thinking.
+        </div>
+        <div class="alert-box alert-warn" style="margin:0">
+          <strong>2. AUTHORITY</strong><br>
+          "This is your CEO / IT department / the police." — we're conditioned to comply with authority figures.
+        </div>
+        <div class="alert-box alert-info" style="margin:0">
+          <strong>3. SCARCITY</strong><br>
+          "Only 2 slots remaining for this security verification." — FOMO overrides skepticism.
+        </div>
+        <div class="alert-box alert-success" style="margin:0">
+          <strong>4. SOCIAL PROOF</strong><br>
+          "Your colleagues have already verified their accounts." — conformity pressure.
+        </div>
+        <div class="alert-box alert-danger" style="margin:0">
+          <strong>5. RECIPROCITY</strong><br>
+          Attacker does you a small favor first, then asks you for access. Hard to refuse.
+        </div>
+        <div class="alert-box alert-warn" style="margin:0">
+          <strong>6. LIKING / FAMILIARITY</strong><br>
+          Attacker researches you on LinkedIn and mentions your colleague's name. You feel they're "one of us."
+        </div>
+      </div>
+    </div>
+
+    <!-- REAL SCENARIOS -->
+    <div class="lesson-block">
+      <h2>Real-World Social Engineering Scenarios</h2>
+
+      <div style="background:var(--panel2);border:1px solid var(--border);padding:1.5rem;margin-bottom:1.2rem;border-left:3px solid var(--accent2)">
+        <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent2);letter-spacing:2px;margin-bottom:0.7rem">SCENARIO A — VISHING (VOICE PHISHING)</p>
+        <p>"Hi, this is Mark from IT. We've detected a malware infection on your workstation. I need you to install this remote access tool immediately so we can fix it before it spreads to the whole network. I'll send you the download link now — it's urgent, we have 10 minutes."</p>
+        <div class="alert-box alert-danger" style="margin-top:1rem">🚩 <strong>What's happening:</strong> Urgency + Authority + Fear. The attacker wants you to install a Remote Access Trojan (RAT). Real IT teams never cold-call you to install software. Always hang up and call IT directly using the official number.</div>
+      </div>
+
+      <div style="background:var(--panel2);border:1px solid var(--border);padding:1.5rem;margin-bottom:1.2rem;border-left:3px solid var(--warn)">
+        <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--warn);letter-spacing:2px;margin-bottom:0.7rem">SCENARIO B — PRETEXTING</p>
+        <p>"Good afternoon, I'm Sarah from Audit. I've been asked to review your department's access logs before the board meeting. Could you let me know your system login just to verify the correct account is being audited? I'm under tight deadline and your manager approved this."</p>
+        <div class="alert-box alert-warn" style="margin-top:1rem">🚩 <strong>What's happening:</strong> A fabricated story (pretext) + Authority + Urgency + name-dropping. No legitimate auditor ever needs your password. Always verify identity through official channels before sharing anything.</div>
+      </div>
+
+      <div style="background:var(--panel2);border:1px solid var(--border);padding:1.5rem;border-left:3px solid var(--accent3)">
+        <p style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent3);letter-spacing:2px;margin-bottom:0.7rem">SCENARIO C — BAITING</p>
+        <p>You find a USB drive in the office car park labeled "Salary_Report_2026.xlsx". You plug it into your work computer to find out whose it is.</p>
+        <div class="alert-box alert-success" style="margin-top:1rem">🚩 <strong>What's happening:</strong> This is baiting — the USB contains malware that auto-executes when plugged in. Curiosity is the trigger. NEVER plug in unknown USB drives. Turn them in to IT security instead.</div>
+      </div>
+    </div>
+
+    <!-- LESSON: OSINT THREAT -->
+    <div class="lesson-block">
+      <h2>How Attackers Research You First (OSINT)</h2>
+      <p>Before contacting you, attackers use Open Source Intelligence (OSINT) to build a profile:</p>
+      <ul>
+        <li>Your <strong style="color:var(--accent)">LinkedIn</strong> — job title, colleagues, projects, company hierarchy</li>
+        <li>Your <strong style="color:var(--accent)">social media</strong> — hobbies, travel, relationships, grievances</li>
+        <li>Your <strong style="color:var(--accent)">company website</strong> — org chart, email format, office locations</li>
+        <li>Your <strong style="color:var(--accent)">data breach dumps</strong> — old passwords that you might still be using</li>
+        <li>Your <strong style="color:var(--accent)">public calendar invites</strong> — knowing when you're in a meeting and can't verify things</li>
+      </ul>
+      <div class="alert-box alert-info">💡 Google yourself and your company name. What can an attacker learn about you in 10 minutes? Limit public exposure of job details, colleagues' names, and internal processes.</div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-section">
+      <h3>// KNOWLEDGE CHECK</h3>
+      <div id="quiz-module3"></div>
+      <div class="quiz-score" id="quiz-module3-score"></div>
+    </div>
+
+    <button class="btn-complete" onclick="completeModule3()">✓ COMPLETE MODULE &amp; EARN 100 XP</button>
+
+    <div class="nav-buttons">
+      <a href="module2.html" class="btn-nav">← MODULE 02</a>
+      <a href="module4.html" class="btn-nav primary">MODULE 04 →</a>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+  <script>
+    initQuiz('quiz-module3', [
+      {
+        question: "A caller claims to be from your bank's fraud team and says your account is being drained. They ask you to 'verify' your account number and PIN to stop the transfer. What do you do?",
+        options: ["Provide the info — it's urgent and it's the fraud team", "Ask for their name then provide the info", "Hang up and call your bank using the official number on the back of your card", "Ask them to email you instead"],
+        correct: 2,
+        explanation: "This is vishing. Hang up and call your bank's official number independently. No legitimate fraud team ever needs your full PIN."
+      },
+      {
+        question: "Someone leaves a USB drive labeled 'CONFIDENTIAL - Executive Salaries 2026' in the office lobby. You should:",
+        options: ["Plug it into your computer to identify the owner", "Leave it where it is", "Hand it to the IT/security team without plugging it in", "Check it on a personal device to be safe"],
+        correct: 2,
+        explanation: "This is a baiting attack. Never plug in unknown USB drives. Give it to IT/security who have isolated systems to safely investigate."
+      },
+      {
+        question: "Which psychological principle is being used when an attacker says: 'All 47 of your colleagues have already completed this verification. You're the only one left.'",
+        options: ["Authority", "Urgency", "Social proof", "Reciprocity"],
+        correct: 2,
+        explanation: "This is social proof — making you feel left out or non-compliant compared to your peers. It's designed to bypass critical thinking through conformity pressure."
+      },
+      {
+        question: "An attacker researches your LinkedIn before calling you, then mentions your manager's name and a project you're working on. This technique is called:",
+        options: ["Spear phishing support", "Pretexting with OSINT", "Generic social engineering", "BEC attack"],
+        correct: 1,
+        explanation: "This is pretexting enhanced by OSINT (Open Source Intelligence). The personal details make the fake scenario far more convincing. Always verify identity regardless of what someone seems to know."
+      }
+    ]);
+
+    function completeModule3() {
+      PHISHGUARD.completeModule(3);
+      const btn = document.querySelector('.btn-complete');
+      btn.textContent = '✓ MODULE COMPLETE!';
+      btn.style.background = 'rgba(57,255,20,0.1)';
+      btn.disabled = true;
+      setTimeout(() => { window.location.href = 'module4.html'; }, 1200);
+    }
+  </script>
+</body>
+</html>
